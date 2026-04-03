@@ -19,5 +19,8 @@ pages/
 embed.py
 embeddings.json
 
+# Claude Code
+.claude/
+
 # macOS
 .DS_Store
